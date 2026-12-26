@@ -1,3 +1,5 @@
+> **Older copy.** This repository holds a December 5 snapshot of Fennec Skies. The current source is
+> **novyra-apps/swing-** (with the trailing dash), which has the newer game modes and the test fixes.
 
 ## Open and build (Android Studio)
 File > Open > select this folder, let Gradle sync, press Run.
